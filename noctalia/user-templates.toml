@@ -1,0 +1,46 @@
+[config]
+
+[templates]
+
+# User-defined templates
+# Add your custom templates below
+# Example:
+
+[templates.cava]
+input_path = '~/.config/noctalia/templates/cava'
+output_path = '~/.config/cava/themes/noctalia'
+post_hook = 'pkill -SIGUSR2 cava'
+
+[templates.rmpc]
+input_path = '~/.config/noctalia/templates/rmpc-theme.ron'
+output_path = '~/.config/rmpc/themes/current.ron'
+post_hook = '/home/axelnixos/.config/noctalia/scripts/refresh_rmpc.sh'
+
+[templates.starship]
+input_path = '~/.config/matugen/starship.toml'
+output_path = "~/.config/starship.toml"
+
+
+
+
+
+
+
+
+[theme.templates.user.noctalia-colloid]
+input_path = "~/.config/noctalia/templates/Noctalia-Colloid.sh"
+output_path = "~/.cache/noctalia/Noctalia-Colloid-apply.sh"
+post_hook = "bash ~/.cache/noctalia/Noctalia-Colloid-apply.sh"
+
+[theme.templates.user.noctalia-papirus]
+input_path = "~/.config/noctalia/templates/Noctalia-Papirus.sh"
+output_path = "~/.cache/noctalia/Noctalia-Papirus-apply.sh"
+post_hook = "bash ~/.cache/noctalia/Noctalia-Papirus-apply.sh"
+
+
+
+
+
+
+
+

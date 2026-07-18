@@ -1,0 +1,134 @@
+sw_volume: 65
+audio_device_state:1:PipeWire Output
+audio_device_state:1:FIFO for visualizer
+state: stop
+current: 0
+random: 0
+repeat: 0
+single: 0
+consume: 0
+crossfade: 0
+mixrampdb: 0
+mixrampdelay: -1
+lastloadedplaylist: 
+playlist_begin
+0:Ashawo - Remix - Flavour.flac
+1:Rapp Snitch Knishes - MF DOOM; Mr. Fantastik.flac
+2:We Are The People - Empire Of The Sun.flac
+3:Praise The Lord (Da Shine) (feat. Skepta) - A$AP Rocky; Skepta.flac
+4:XXX. FEAT. U2 - Kendrick Lamar; U2.flac
+5:Six Days - Remix - DJ Shadow; Mos Def.flac
+6:季節は次々死んでいく - amazarashi.flac
+7:Habits (Stay High) - Hippie Sabotage Remix - Tove Lo; Hippie Sabotage.flac
+8:Duvet - bôa.flac
+9:See You Again (feat. Kali Uchis) - Tyler, The Creator; Kali Uchis.flac
+10:Alucin - Eugenio Esquivel; Grupo Marca Registrada; Sebastian Esquivel; Los Esquivel.flac
+11:Conteo - Don Omar.flac
+12:Frances Limon - Los Enanitos Verdes.flac
+13:Black Beatles - Rae Sremmurd; Gucci Mane.flac
+14:Super Shy - NewJeans.flac
+15:Guaya Guaya - Don Omar.flac
+16:Alright - Kendrick Lamar.flac
+17:Big Poppa - 2005 Remaster - The Notorious B.I.G.flac
+18:Happier - Marshmello; Bastille.flac
+19:Quitipon - Radio Edit - E.A. Flow.flac
+20:DtMF - Bad Bunny.flac
+21:Sexy Bitch (feat. Akon) - David Guetta; Akon.flac
+22:Kiss Me More (feat. SZA) - Doja Cat; SZA.flac
+23:Gangsta's Paradise - Coolio; L.V.flac
+24:Flashing Lights - Kanye West; Dwele.flac
+25:RAWFEAR - Twenty One Pilots.flac
+26:Viajo Sin Ver (feat. Duran the Coach & Yondoe) - Jon Z; Duran The Coach; Yondoe.flac
+27:DM - Mueka; Cosculluela.flac
+28:Sabes A Chocolate - Kumbia Kings; A.B. Quintanilla III; Pee Wee Gonzalez.flac
+29:505 - Arctic Monkeys.flac
+30:Need to Know - Doja Cat.flac
+31:Pursuit Of Happiness - Extended Steve Aoki Remix - Kid Cudi; MGMT; Ratatat; Steve Aoki.flac
+32:Inglés En Miami - Rawayana; Manuel Turizo.flac
+33:La Bilirrubina - Juan Luis Guerra 4.40.flac
+34:The Real Slim Shady - Eminem.flac
+35:The Breaks - Kurtis Blow.flac
+36:How Sweet - NewJeans.flac
+37:Famous - Kanye West.flac
+38:Middle - DJ Snake; Bipolar Sunshine.flac
+39:MILLION DOLLAR BABY - Tommy Richman.flac
+40:Chiquilla - A.B. Quintanilla III Y Los Kumbia Kings.flac
+41:Heathens - Twenty One Pilots.flac
+42:I Wonder - Kanye West.flac
+43:Young, Wild & Free (feat. Bruno Mars) - Snoop Dogg; Wiz Khalifa; Bruno Mars.flac
+44:The Contract - Twenty One Pilots.flac
+45:Young Dumb & Broke - Khalid.flac
+46:Dutty Love - Don Omar; NATTI NATASHA.flac
+47:Promiscuous - Nelly Furtado; Timbaland.flac
+48:Insane in the Brain - Cypress Hill.flac
+49:One Beer - MF DOOM.flac
+50:Ms. Jackson - Outkast.flac
+51:Hasta Abajo - Don Omar.flac
+52:California Love - Original Version - 2Pac; Roger; Dr. Dre.flac
+53:Ojitos Chiquitos - Don Omar.flac
+54:Royals - Lorde.flac
+55:Heat Waves - Glass Animals.flac
+56:P.I.M.P - 50 Cent.flac
+57:We Be Burnin' - Sean Paul.flac
+58:Black and Yellow - Wiz Khalifa.flac
+59:Bella - Wolfine.flac
+60:a lot - 21 Savage.flac
+61:I'm Gonna Miss You - Milli Vanilli.flac
+62:Ella No Esta Por Mi - Blackberry Adicta - Comando Tiburon.flac
+63:Say So - Doja Cat.flac
+64:Feet Don't Fail Me Now - Joy Crookes.flac
+65:Look At Me Now (feat. Lil' Wayne & Busta Rhymes) - Chris Brown; Lil Wayne; Busta Rhymes.flac
+66:Walk It Out - Unk.flac
+67:Cool With You - NewJeans.flac
+68:Two of Hearts - Stacey Q.flac
+69:Boom Boom - A.B. Quintanilla III Y Los Kumbia Kings.flac
+70:Without Me - Eminem.flac
+71:Money Trees - Kendrick Lamar; Jay Rock.flac
+72:All Eyez On Me (ft. Big Syke) - 2Pac; Big Syke.flac
+73:Act A Fool - Ludacris.flac
+74:Thotiana - Blueface.flac
+75:Na Na Na (Dulce Niña) - A.B. Quintanilla III Y Los Kumbia Kings.flac
+76:Tom's Diner - AnnenMayKantereit; Giant Rooks.flac
+77:PRIDE - Kendrick Lamar.flac
+78:Como Yo Le Doy - Spanglish Version - Pitbull; Don Miguelo.flac
+79:Level of Concern - Twenty One Pilots.flac
+80:Superman - Eminem; Dina Rae.flac
+81:Not Like Us - Kendrick Lamar.flac
+82:Paint The Town Red - Doja Cat.flac
+83:All Caps - Madvillain; Madlib; MF DOOM.flac
+84:Juicy - Doja Cat; Tyga.flac
+85:Agua Y Guaro - Version Soca - JR Ranks; Mach & Daddy.flac
+86:Welcome To Jamrock - Damian Marley.flac
+87:High No More - Hajaj.flac
+88:PUNK TACTICS - Joey Valence & Brae.flac
+89:Bruk It Down - Mr. Vegas.flac
+90:Blue Zone - Don Omar.flac
+91:Mardi Gras - (The Remix) - Album Version (Explicit) - Joe Budden; Tanto Metro & Devonte.flac
+92:ANTIFRAGILE - LE SSERAFIM.flac
+93:Dirty Harry (feat. Bootie Brown) - Gorillaz; Bootie Brown.flac
+94:Stan - Eminem; Dido.flac
+95:El Baile del Pescao - Aldo Ranks.flac
+96:Me Rehúso - Danny Ocean.flac
+97:Jump Around - House Of Pain.flac
+98:Una Vaina Loca - Fuego.flac
+99:Hit 'Em Up - Single Version - 2Pac; Outlawz.flac
+100:ETA - NewJeans.flac
+101:0 Sentimientos (feat. Baby Rasta, Darkiel, Messiah & Lyan) - Remix - Jon Z; Noriel; Baby Rasta; Darkiel; Messiah; Lyan.flac
+102:サンキュー！！ - Home Made Kazoku.flac
+103:Drum Show - Twenty One Pilots.flac
+104:Ginseng Strip 2002 - Yung Lean.flac
+105:World Hold On (Children of the Sky) - Radio Edit - Bob Sinclar; Steve Edwards.flac
+106:DUCKWORTH - Kendrick Lamar.flac
+107:Going On - Gnarls Barkley; CeeLo Green; Danger Mouse.flac
+108:Cookie - NewJeans.flac
+109:Oddloop - frederic.flac
+110:Cinema (feat. Gary Go) - Skrillex Remix - Benny Benassi; Gary Go; Skrillex.flac
+111:Play Hard (feat. Ne-Yo & Akon) - David Guetta; Ne-Yo; Akon.flac
+112:No Beef (feat. Miss Palmer) - Vocal Mix - AFROJACK; Steve Aoki; Miss Palmer.flac
+113:Tokyo Drift (Fast & Furious) - From The Fast And The Furious Tokyo Drift Soundtrack - Teriyaki Boyz.flac
+114:Get Ur Freak On - Missy Elliott.flac
+115:Get Into It (Yuh) - Doja Cat.flac
+116:Tongue Tied - GROUPLOVE.flac
+117:Still D.R.E - Dr. Dre; Snoop Dogg.flac
+118:Many Men (Wish Death) - 50 Cent.flac
+playlist_end

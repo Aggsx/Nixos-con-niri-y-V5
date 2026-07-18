@@ -1,0 +1,1669 @@
+info_begin
+format: 2
+mpd_version: 0.24.9
+fs_charset: UTF-8
+tag: Artist
+tag: ArtistSort
+tag: Album
+tag: AlbumSort
+tag: AlbumArtist
+tag: AlbumArtistSort
+tag: Title
+tag: TitleSort
+tag: Track
+tag: Name
+tag: Genre
+tag: Mood
+tag: Date
+tag: OriginalDate
+tag: Composer
+tag: ComposerSort
+tag: Performer
+tag: Conductor
+tag: Work
+tag: Movement
+tag: MovementNumber
+tag: ShowMovement
+tag: Ensemble
+tag: Location
+tag: Grouping
+tag: Disc
+tag: Label
+tag: MUSICBRAINZ_ARTISTID
+tag: MUSICBRAINZ_ALBUMID
+tag: MUSICBRAINZ_ALBUMARTISTID
+tag: MUSICBRAINZ_TRACKID
+tag: MUSICBRAINZ_RELEASETRACKID
+tag: MUSICBRAINZ_WORKID
+tag: MUSICBRAINZ_RELEASEGROUPID
+info_end
+song_begin: サンキュー！！ - Home Made Kazoku.flac
+Time: 273.48
+Title: サンキュー！！
+Artist: Home Made Kazoku
+Album: 〜Heartful Best Songs〜　“Thank You!!”
+AlbumArtist: Home Made Kazoku
+Date: 2005-01-01
+Track: 1
+Disc: 1
+Genre: J-Pop
+Format: 44100:16:2
+mtime: 1776044054
+added: 1773550630
+song_end
+song_begin: Inglés En Miami - Rawayana; Manuel Turizo.flac
+Time: 202.386
+Title: Inglés En Miami
+Artist: Rawayana; Manuel Turizo
+Album: ¿Dónde Es El After?
+AlbumArtist: Rawayana
+Date: 2026-01-01
+Track: 3
+Disc: 1
+Format: 48000:24:2
+mtime: 1776044129
+added: 1773550630
+song_end
+song_begin: 0 Sentimientos (feat. Baby Rasta, Darkiel, Messiah & Lyan) - Remix - Jon Z; Noriel; Baby Rasta; Darkiel; Messiah; Lyan.flac
+Time: 335.736
+Title: 0 Sentimientos (feat. Baby Rasta, Darkiel, Messiah & Lyan) - Remix
+Artist: Jon Z; Noriel; Baby Rasta; Darkiel; Messiah; Lyan
+Album: 0 Sentimientos (feat. Baby Rasta, Darkiel, Messiah & Lyan) [Remix]
+AlbumArtist: Jon Z; Noriel
+Date: 2016-11-24
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044033
+added: 1773550630
+song_end
+song_begin: Act A Fool - Ludacris.flac
+Time: 270.733
+Title: Act A Fool
+Artist: Ludacris
+Album: 2 Fast 2 Furious (Soundtrack)
+AlbumArtist: Various Artists
+Date: 2003-05-27
+Track: 2
+Disc: 1
+Genre: Soundtrack; Rap; Hip-Hop; Hip Hop; Rnb
+Format: 44100:16:2
+mtime: 1776043901
+added: 1773550630
+song_end
+song_begin: Still D.R.E - Dr. Dre; Snoop Dogg.flac
+Time: 270.586
+Title: Still D.R.E.
+Artist: Dr. Dre; Snoop Dogg
+Album: 2001
+AlbumArtist: Dr. Dre
+Date: 1999-11-16
+Track: 4
+Disc: 1
+Genre: Rap; Hip-Hop; Hip Hop; Gangsta Rap; G-Funk
+Format: 44100:16:2
+mtime: 1776043787
+added: 1773550630
+song_end
+song_begin: Na Na Na (Dulce Niña) - A.B. Quintanilla III Y Los Kumbia Kings.flac
+Time: 207.56
+Title: Na Na Na (Dulce Niña)
+Artist: A.B. Quintanilla III Y Los Kumbia Kings
+Album: A.B. Quintanilla III Presents Kumbia Kings Greatest Hits "Album Versions"
+AlbumArtist: A.B. Quintanilla III; Kumbia Kings
+Date: 2007-01-01
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044081
+added: 1773550630
+song_end
+song_begin: Sabes A Chocolate - Kumbia Kings; A.B. Quintanilla III; Pee Wee Gonzalez.flac
+Time: 227.20000000000002
+Title: Sabes A Chocolate
+Artist: Kumbia Kings; A.B. Quintanilla III; Pee Wee Gonzalez
+Album: A.B. Quintanilla III Presents Kumbia Kings Greatest Hits "Album Versions"
+AlbumArtist: A.B. Quintanilla III; Kumbia Kings
+Date: 2007-01-01
+Track: 3
+Disc: 1
+Genre: Blues; Latin
+Format: 44100:16:2
+mtime: 1776044071
+added: 1773550630
+song_end
+song_begin: Boom Boom - A.B. Quintanilla III Y Los Kumbia Kings.flac
+Time: 256.306
+Title: Boom Boom
+Artist: A.B. Quintanilla III Y Los Kumbia Kings
+Album: A.B. Quintanilla III Presents Kumbia Kings Greatest Hits "Album Versions"
+AlbumArtist: A.B. Quintanilla III; Kumbia Kings
+Date: 2007-01-01
+Track: 11
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044092
+added: 1773550630
+song_end
+song_begin: Agua Y Guaro - Version Soca - JR Ranks; Mach & Daddy.flac
+Time: 228.858
+Title: Agua Y Guaro - Version Soca
+Artist: JR Ranks; Mach & Daddy
+Album: Agua Y Guaro (Version Soca)
+AlbumArtist: JR Ranks; Mach & Daddy
+Date: 2024-02-15
+Track: 1
+Disc: 1
+Format: 44100:24:2
+mtime: 1776044231
+added: 1773550630
+song_end
+song_begin: All Eyez On Me (ft. Big Syke) - 2Pac; Big Syke.flac
+Time: 307.773
+Title: All Eyez On Me (ft. Big Syke)
+Artist: 2Pac; Big Syke
+Album: All Eyez On Me
+AlbumArtist: 2Pac
+Date: 1996-02-13
+Track: 10
+Disc: 2
+Genre: Rap; Hip-Hop; Hip Hop; Gangsta Rap; Pop Rap
+Format: 44100:16:2
+mtime: 1776043688
+added: 1773550630
+song_end
+song_begin: Alucin - Eugenio Esquivel; Grupo Marca Registrada; Sebastian Esquivel; Los Esquivel.flac
+Time: 197.114
+Title: Alucin
+Artist: Eugenio Esquivel; Grupo Marca Registrada; Sebastian Esquivel; Los Esquivel
+Album: Alucin
+AlbumArtist: Eugenio Esquivel; Grupo Marca Registrada; Sebastian Esquivel
+Date: 2023-11-17
+Track: 1
+Disc: 1
+Format: 44100:24:2
+mtime: 1776044239
+added: 1773550630
+song_end
+song_begin: Young Dumb & Broke - Khalid.flac
+Time: 202.534
+Title: Young Dumb & Broke
+Artist: Khalid
+Album: American Teen
+AlbumArtist: Khalid
+Date: 2017-04-27
+Track: 2
+Disc: 1
+Genre: Pop; House; Hip Hop; American Teen
+Format: 44100:24:2
+mtime: 1776044136
+added: 1773550630
+song_end
+song_begin: ANTIFRAGILE - LE SSERAFIM.flac
+Time: 184.44400000000002
+Title: ANTIFRAGILE
+Artist: LE SSERAFIM
+Album: ANTIFRAGILE
+AlbumArtist: LE SSERAFIM
+Date: 2022-10-17
+Track: 2
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043998
+added: 1773550630
+song_end
+song_begin: La Bilirrubina - Juan Luis Guerra 4.40.flac
+Time: 245.12
+Title: La Bilirrubina
+Artist: Juan Luis Guerra 4.40
+Album: Bachata Rosa
+AlbumArtist: Juan Luis Guerra 4.40
+Date: 1990-01-01
+Track: 6
+Disc: 1
+Genre: Electronic; Pop; Ambient; Jazz; Spanish
+Format: 44100:16:2
+mtime: 1776044022
+added: 1773550630
+song_end
+song_begin: Bella - Wolfine.flac
+Time: 197.12
+Title: Bella
+Artist: Wolfine
+Album: Bella
+AlbumArtist: Wolfine
+Date: 2017-09-27
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043585
+added: 1773550630
+song_end
+song_begin: Two of Hearts - Stacey Q.flac
+Time: 239.693
+Title: Two of Hearts
+Artist: Stacey Q
+Album: Better Than Heaven
+AlbumArtist: Stacey Q
+Date: 1986-01-01
+Track: 1
+Disc: 1
+Genre: Rock; Electronic; Pop; Dance; House
+Format: 44100:16:2
+mtime: 1776044118
+added: 1773550630
+song_end
+song_begin: RAWFEAR - Twenty One Pilots.flac
+Time: 202.266
+Title: RAWFEAR
+Artist: Twenty One Pilots
+Album: Breach
+AlbumArtist: Twenty One Pilots
+Date: 2025-09-12
+Track: 2
+Disc: 1
+Genre: Pop Rock; Alternative Pop
+Format: 48000:24:2
+mtime: 1776044205
+added: 1773550630
+song_end
+song_begin: Como Yo Le Doy - Spanglish Version - Pitbull; Don Miguelo.flac
+Time: 262.706
+Title: Como Yo Le Doy - Spanglish Version
+Artist: Pitbull; Don Miguelo
+Album: Dale
+AlbumArtist: Pitbull
+Date: 2015-07-17
+Track: 2
+Disc: 1
+Genre: Pop; Electro; Hip Hop; Pop Rap; Latin
+Format: 44100:16:2
+mtime: 1776044017
+added: 1773550630
+song_end
+song_begin: PRIDE - Kendrick Lamar.flac
+Time: 275.253
+Title: PRIDE.
+Artist: Kendrick Lamar
+Album: DAMN.
+AlbumArtist: Kendrick Lamar
+Date: 2017-04-14
+Track: 7
+Disc: 1
+Genre: Neo Soul; West Coast Hip Hop; Conscious Hip Hop; Westcoast Rap
+Format: 44100:16:2
+mtime: 1776043465
+added: 1773550630
+song_end
+song_begin: XXX. FEAT. U2 - Kendrick Lamar; U2.flac
+Time: 254.20000000000002
+Title: XXX. FEAT. U2.
+Artist: Kendrick Lamar; U2
+Album: DAMN.
+AlbumArtist: Kendrick Lamar
+Date: 2017-04-14
+Track: 11
+Disc: 1
+Genre: Experimental Hip Hop; West Coast Hip Hop; Conscious Hip Hop; Political Hip Hop; Westcoast Rap
+Format: 44100:16:2
+mtime: 1776043760
+added: 1773550630
+song_end
+song_begin: DUCKWORTH - Kendrick Lamar.flac
+Time: 248.613
+Title: DUCKWORTH.
+Artist: Kendrick Lamar
+Album: DAMN.
+AlbumArtist: Kendrick Lamar
+Date: 2017-04-13
+Track: 14
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043472
+added: 1773550630
+song_end
+song_begin: DtMF - Bad Bunny.flac
+Time: 237.11700000000002
+Title: DtMF
+Artist: Bad Bunny
+Album: DeBÍ TiRAR MáS FOToS
+AlbumArtist: Bad Bunny
+Date: 2025-01-05
+Track: 16
+Disc: 1
+Genre: Pop; Spanish; Latin Pop; Billboard Hot 100; 5+ Wochen
+Format: 44100:24:2
+mtime: 1776043987
+added: 1773550630
+song_end
+song_begin: Mardi Gras - (The Remix) - Album Version (Explicit) - Joe Budden; Tanto Metro & Devonte.flac
+Time: 311.093
+Title: Mardi Gras - (The Remix) - Album Version (Explicit)
+Artist: Joe Budden; Tanto Metro & Devonte
+Album: Def Jamaica
+AlbumArtist: Various Artists
+Date: 2003-01-01
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044255
+added: 1773550630
+song_end
+song_begin: Dirty Harry (feat. Bootie Brown) - Gorillaz; Bootie Brown.flac
+Time: 230.42600000000002
+Title: Dirty Harry (feat. Bootie Brown)
+Artist: Gorillaz; Bootie Brown
+Album: Demon Days
+AlbumArtist: Gorillaz
+Date: 2005-05-23
+Track: 5
+Disc: 1
+Genre: Rock; Electronic; Downtempo; Pop; Alternative Rock
+Format: 44100:16:2
+mtime: 1776043840
+added: 1773550630
+song_end
+song_begin: El Baile del Pescao - Aldo Ranks.flac
+Time: 288.64
+Title: El Baile del Pescao
+Artist: Aldo Ranks
+Album: Diferente
+AlbumArtist: Aldo Ranks
+Date: 2003-03-14
+Track: 12
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044268
+added: 1776045761
+song_end
+song_begin: DM - Mueka; Cosculluela.flac
+Time: 248.186
+Title: DM
+Artist: Mueka; Cosculluela
+Album: DM
+AlbumArtist: Cosculluela; Mueka
+Date: 2016-06-30
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044038
+added: 1773550630
+song_end
+song_begin: Heat Waves - Glass Animals.flac
+Time: 238.805
+Title: Heat Waves
+Artist: Glass Animals
+Album: Dreaming Day
+AlbumArtist: Various Artists
+Date: 2023-09-04
+Track: 16
+Disc: 1
+Genre: Pop; Synth-Pop; Psychedelic Pop; Pop Rock; Indietronica
+Format: 48000:24:2
+mtime: 1776043568
+added: 1773550630
+song_end
+song_begin: Drum Show - Twenty One Pilots.flac
+Time: 203.773
+Title: Drum Show
+Artist: Twenty One Pilots
+Album: Drum Show
+AlbumArtist: Twenty One Pilots
+Date: 2025-08-18
+Track: 1
+Disc: 1
+Genre: Alternative Rock; Post-Punk Revival
+Format: 48000:24:2
+mtime: 1776043963
+added: 1773550630
+song_end
+song_begin: The Contract - Twenty One Pilots.flac
+Time: 228
+Title: The Contract
+Artist: Twenty One Pilots
+Album: Drum Show
+AlbumArtist: Twenty One Pilots
+Date: 2025-08-18
+Track: 2
+Disc: 1
+Genre: Breakbeat; Alternative Dance
+Format: 48000:24:2
+mtime: 1776043971
+added: 1773550630
+song_end
+song_begin: Cinema (feat. Gary Go) - Skrillex Remix - Benny Benassi; Gary Go; Skrillex.flac
+Time: 307.89300000000003
+Title: Cinema (feat. Gary Go) - Skrillex Remix
+Artist: Benny Benassi; Gary Go; Skrillex
+Album: Electroman
+AlbumArtist: Benny Benassi
+Date: 2011-06-07
+Track: 13
+Disc: 1
+Genre: Electronic; Dubstep; House; Electro; Techno
+Format: 44100:16:2
+mtime: 1776044279
+added: 1776045761
+song_end
+song_begin: Middle - DJ Snake; Bipolar Sunshine.flac
+Time: 220.573
+Title: Middle
+Artist: DJ Snake; Bipolar Sunshine
+Album: Encore
+AlbumArtist: DJ Snake
+Date: 2016-08-05
+Track: 2
+Disc: 1
+Genre: Electronic; Pop; Dance; House; Hip Hop
+Format: 44100:16:2
+mtime: 1776043547
+added: 1773550630
+song_end
+song_begin: Look At Me Now (feat. Lil' Wayne & Busta Rhymes) - Chris Brown; Lil Wayne; Busta Rhymes.flac
+Time: 222.586
+Title: Look At Me Now (feat. Lil' Wayne & Busta Rhymes)
+Artist: Chris Brown; Lil Wayne; Busta Rhymes
+Album: F.A.M.E. (Expanded Edition)
+AlbumArtist: Chris Brown
+Date: 2011-03-22
+Track: 4
+Disc: 1
+Genre: Electronic; Pop; Rap; Hip Hop; Soul
+Format: 44100:16:2
+mtime: 1776043736
+added: 1773550630
+song_end
+song_begin: Thotiana - Blueface.flac
+Time: 129.264
+Title: Thotiana
+Artist: Blueface
+Album: Famous Cryp
+AlbumArtist: Blueface
+Date: 2018-12-18
+Track: 3
+Disc: 1
+Genre: Pop; West Coast Hip Hop; 13
+Format: 44100:16:2
+mtime: 1776043994
+added: 1773550630
+song_end
+song_begin: 505 - Arctic Monkeys.flac
+Time: 253.586
+Title: 505
+Artist: Arctic Monkeys
+Album: Favourite Worst Nightmare
+AlbumArtist: Arctic Monkeys
+Date: 2007-04-22
+Track: 12
+Disc: 1
+Genre: Rock; Alternative Rock; Britannique; Indie Rock; Indie
+Format: 44100:16:2
+mtime: 1776043552
+added: 1773550630
+song_end
+song_begin: Feet Don't Fail Me Now - Joy Crookes.flac
+Time: 198.8
+Title: Feet Don't Fail Me Now
+Artist: Joy Crookes
+Album: Feet Don't Fail Me Now
+AlbumArtist: Joy Crookes
+Date: 2021-06-16
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043703
+added: 1773550630
+song_end
+song_begin: See You Again (feat. Kali Uchis) - Tyler, The Creator; Kali Uchis.flac
+Time: 180.386
+Title: See You Again (feat. Kali Uchis)
+Artist: Tyler, The Creator; Kali Uchis
+Album: Flower Boy
+AlbumArtist: Tyler, The Creator
+Date: 2017-07-21
+Track: 4
+Disc: 1
+Genre: Hip Hop
+Format: 44100:16:2
+mtime: 1776043589
+added: 1773550630
+song_end
+song_begin: Chiquilla - A.B. Quintanilla III Y Los Kumbia Kings.flac
+Time: 210.306
+Title: Chiquilla
+Artist: A.B. Quintanilla III Y Los Kumbia Kings
+Album: From KK To Kumbia All-Starz
+AlbumArtist: A.B. Quintanilla III; Kumbia All Starz
+Date: 2006-01-01
+Track: 6
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044085
+added: 1773550630
+song_end
+song_begin: Gangsta's Paradise - Coolio; L.V.flac
+Time: 241.933
+Title: Gangsta's Paradise
+Artist: Coolio; L.V.
+Album: Gangsta's Paradise
+AlbumArtist: Coolio
+Date: 1995-11-07
+Track: 3
+Disc: 1
+Genre: Rock; Soundtrack; Alternative Rock; Rap; Blues
+Format: 44100:16:2
+mtime: 1776043797
+added: 1773550630
+song_end
+song_begin: Many Men (Wish Death) - 50 Cent.flac
+Time: 256.24
+Title: Many Men (Wish Death)
+Artist: 50 Cent
+Album: Get Rich Or Die Tryin'
+AlbumArtist: 50 Cent
+Date: 2003-02-06
+Track: 4
+Disc: 1
+Genre: Rap; Blues; Hip-Hop; Hip Hop; Gangsta Rap
+Format: 44100:16:2
+mtime: 1776043830
+added: 1773550630
+song_end
+song_begin: P.I.M.P - 50 Cent.flac
+Time: 249.48000000000002
+Title: P.I.M.P.
+Artist: 50 Cent
+Album: Get Rich Or Die Tryin'
+AlbumArtist: 50 Cent
+Date: 2003-02-06
+Track: 11
+Disc: 1
+Genre: Pop; Rap; Blues; Hip-Hop; Hip Hop
+Format: 44100:16:2
+mtime: 1776043792
+added: 1773550630
+song_end
+song_begin: Money Trees - Kendrick Lamar; Jay Rock.flac
+Time: 386.906
+Title: Money Trees
+Artist: Kendrick Lamar; Jay Rock
+Album: good kid, m.A.A.d city (Deluxe)
+AlbumArtist: Kendrick Lamar
+Date: 2012-10-22
+Track: 5
+Disc: 1
+Genre: Rap; Hip Hop; West Coast Hip Hop; Rap/Hip-Hop; Contemporary Rap;Gangsta Rap;Hardcore Rap;Rap;West Coast Rap
+Format: 44100:16:2
+mtime: 1776043498
+added: 1773550630
+song_end
+song_begin: I Wonder - Kanye West.flac
+Time: 243.44
+Title: I Wonder
+Artist: Kanye West
+Album: Graduation
+AlbumArtist: Kanye West
+Date: 2007-09-11
+Track: 4
+Disc: 1
+Genre: Rap; Hip-Hop; Electro; Hip Hop; Pop Rap
+Format: 44100:16:2
+mtime: 1776043662
+added: 1773550630
+song_end
+song_begin: Flashing Lights - Kanye West; Dwele.flac
+Time: 237.906
+Title: Flashing Lights
+Artist: Kanye West; Dwele
+Album: Graduation
+AlbumArtist: Kanye West
+Date: 2007-09-11
+Track: 9
+Disc: 1
+Genre: Synthpop; Pop; Rap; Hip-Hop; Hip Hop
+Format: 44100:16:2
+mtime: 1776043667
+added: 1773550630
+song_end
+song_begin: I'm Gonna Miss You - Milli Vanilli.flac
+Time: 239.64000000000001
+Title: I'm Gonna Miss You
+Artist: Milli Vanilli
+Album: Greatest Hits
+AlbumArtist: Milli Vanilli
+Date: 2007-03-01
+Track: 9
+Disc: 1
+Genre: Electronic; Pop; Dance-Pop; Dance Pop; Euro-Dance
+Format: 44100:16:2
+mtime: 1776043874
+added: 1773550630
+song_end
+song_begin: Hit 'Em Up - Single Version - 2Pac; Outlawz.flac
+Time: 312.62600000000003
+Title: Hit 'Em Up - Single Version
+Artist: 2Pac; Outlawz
+Album: Greatest Hits
+AlbumArtist: 2Pac
+Date: 1998-01-01
+Track: 12
+Disc: 1
+Genre: Rap; Hip-Hop; Hip Hop; Gangsta Rap; Hardcore Rap
+Format: 44100:16:2
+mtime: 1776043882
+added: 1773550630
+song_end
+song_begin: California Love - Original Version - 2Pac; Roger; Dr. Dre.flac
+Time: 284.906
+Title: California Love - Original Version
+Artist: 2Pac; Roger; Dr. Dre
+Album: Greatest Hits
+AlbumArtist: 2Pac
+Date: 1998-01-01
+Track: 6
+Disc: 2
+Genre: Rap; Blues; Hip-Hop; Hip Hop; Gangsta Rap
+Format: 44100:16:2
+mtime: 1776043477
+added: 1773550630
+song_end
+song_begin: Heathens - Twenty One Pilots.flac
+Time: 195.92000000000002
+Title: Heathens
+Artist: Twenty One Pilots
+Album: Halloween Hits
+AlbumArtist: Various Artists
+Date: 2023-09-29
+Track: 49
+Disc: 1
+Genre: Rock; Electronic; Soundtrack; Pop; Alternative Rock
+Format: 44100:16:2
+mtime: 1776043559
+added: 1773550630
+song_end
+song_begin: Happier - Marshmello; Bastille.flac
+Time: 214.28900000000002
+Title: Happier
+Artist: Marshmello; Bastille
+Album: Happier (Slowed + Reverb)
+AlbumArtist: Marshmello; Bastille
+Date: 2022-07-18
+Track: 3
+Disc: 1
+Genre: Electronic; Pop; Dance; Electro
+Format: 44100:16:2
+mtime: 1776043487
+added: 1773550630
+song_end
+song_begin: High No More - Hajaj.flac
+Time: 198.845
+Title: High No More
+Artist: Hajaj
+Album: High No More
+AlbumArtist: Hajaj
+Date: 2021-09-24
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043651
+added: 1773550630
+song_end
+song_begin: Walk It Out - Unk.flac
+Time: 219.8
+Title: Walk It Out
+Artist: Unk
+Album: Honey: Rise Up and Dance (Original Motion Picture Soundtrack)
+AlbumArtist: Various Artists
+Date: 2018-03-30
+Track: 6
+Disc: 1
+Format: 44100:24:2
+mtime: 1776043869
+added: 1773550630
+song_end
+song_begin: Say So - Doja Cat.flac
+Time: 237.894
+Title: Say So
+Artist: Doja Cat
+Album: Hot Pink
+AlbumArtist: Doja Cat
+Date: 2019-11-07
+Track: 5
+Disc: 1
+Genre: Pop; Deep House; R&B
+Format: 44100:24:2
+mtime: 1776044186
+added: 1773550630
+song_end
+song_begin: Juicy - Doja Cat; Tyga.flac
+Time: 203.09300000000002
+Title: Juicy
+Artist: Doja Cat; Tyga
+Album: Hot Pink
+AlbumArtist: Doja Cat
+Date: 2019-11-07
+Track: 12
+Disc: 1
+Genre: Hip Hop
+Format: 44100:24:2
+mtime: 1776044178
+added: 1773550630
+song_end
+song_begin: Jump Around - House Of Pain.flac
+Time: 214.946
+Title: Jump Around
+Artist: House Of Pain
+Album: House of Pain (Fine Malt Lyrics)
+AlbumArtist: House Of Pain
+Date: 1992-07-21
+Track: 2
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043824
+added: 1773550630
+song_end
+song_begin: How Sweet - NewJeans.flac
+Time: 219.026
+Title: How Sweet
+Artist: NewJeans
+Album: How Sweet
+AlbumArtist: NewJeans
+Date: 2024-05-24
+Track: 1
+Disc: 1
+Genre: Asian Music
+Format: 44100:16:2
+mtime: 1776043955
+added: 1773550630
+song_end
+song_begin: a lot - 21 Savage.flac
+Time: 288.624
+Title: a lot
+Artist: 21 Savage
+Album: i am > i was
+AlbumArtist: 21 Savage
+Date: 2018-12-21
+Track: 1
+Disc: 1
+Genre: Pop; Rap; Hip Hop; Trap
+Format: 44100:16:2
+mtime: 1776043743
+added: 1773550630
+song_end
+song_begin: Blue Zone - Don Omar.flac
+Time: 211.09300000000002
+Title: Blue Zone
+Artist: Don Omar
+Album: iDon
+AlbumArtist: Don Omar
+Date: 2009-01-01
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043946
+added: 1773550630
+song_end
+song_begin: Ojitos Chiquitos - Don Omar.flac
+Time: 229.026
+Title: Ojitos Chiquitos
+Artist: Don Omar
+Album: King Of Kings
+AlbumArtist: Don Omar
+Date: 2006-05-23
+Track: 3
+Disc: 1
+Genre: Reggae; Spanish; Latin; Reggaeton
+Format: 44100:16:2
+mtime: 1776043925
+added: 1773550630
+song_end
+song_begin: Ginseng Strip 2002 - Yung Lean.flac
+Time: 153.999
+Title: Ginseng Strip 2002
+Artist: Yung Lean
+Album: Lavender
+AlbumArtist: Yung Lean
+Date: 2013-08-16
+Track: 2
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044122
+added: 1773550630
+song_end
+song_begin: Level of Concern - Twenty One Pilots.flac
+Time: 220.05100000000002
+Title: Level of Concern
+Artist: Twenty One Pilots
+Album: Level of Concern
+AlbumArtist: Twenty One Pilots
+Date: 2020-04-09
+Track: 1
+Disc: 1
+Genre: Electronic; Pop; Unknown
+Format: 44100:24:2
+mtime: 1776043535
+added: 1773550630
+song_end
+song_begin: Promiscuous - Nelly Furtado; Timbaland.flac
+Time: 242.293
+Title: Promiscuous
+Artist: Nelly Furtado; Timbaland
+Album: Loose
+AlbumArtist: Nelly Furtado
+Date: 2006-01-01
+Track: 4
+Disc: 1
+Genre: Rock; Electronic; Pop; Hip-Hop; Hip Hop
+Format: 44100:16:2
+mtime: 1776044142
+added: 1773550630
+song_end
+song_begin: All Caps - Madvillain; Madlib; MF DOOM.flac
+Time: 130.48
+Title: All Caps
+Artist: Madvillain; Madlib; MF DOOM
+Album: Madvillainy
+AlbumArtist: Madvillain; Madlib; MF DOOM
+Date: 2004-03-24
+Track: 20
+Disc: 1
+Genre: Rap; Hip-Hop; Hip Hop; Underground Hip Hop
+Format: 44100:16:2
+mtime: 1776043854
+added: 1773550630
+song_end
+song_begin: Frances Limon - Los Enanitos Verdes.flac
+Time: 317.32
+Title: Frances Limon
+Artist: Los Enanitos Verdes
+Album: Mates & Charlas
+AlbumArtist: Various Artists
+Date: 2023-07-21
+Track: 23
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044027
+added: 1773550630
+song_end
+song_begin: Ella No Esta Por Mi - Blackberry Adicta - Comando Tiburon.flac
+Time: 221.988
+Title: Ella No Esta Por Mi - Blackberry Adicta
+Artist: Comando Tiburon
+Album: Me Gusta El Reggaeton SharkDJ Vol. 5
+AlbumArtist: Various Artists
+Date: 2010-03-31
+Track: 4
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044213
+added: 1773550630
+song_end
+song_begin: Me Rehúso - Danny Ocean.flac
+Time: 205.714
+Title: Me Rehúso
+Artist: Danny Ocean
+Album: Me Rehúso
+AlbumArtist: Danny Ocean
+Date: 2016-09-16
+Track: 1
+Disc: 1
+Genre: Pop
+Format: 44100:16:2
+mtime: 1776043657
+added: 1773550630
+song_end
+song_begin: Hasta Abajo - Don Omar.flac
+Time: 232.226
+Title: Hasta Abajo
+Artist: Don Omar
+Album: Meet The Orphans
+AlbumArtist: Don Omar
+Date: 2010-01-01
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043908
+added: 1773550630
+song_end
+song_begin: MILLION DOLLAR BABY - Tommy Richman.flac
+Time: 155.151
+Title: MILLION DOLLAR BABY
+Artist: Tommy Richman
+Album: MILLION DOLLAR BABY
+AlbumArtist: Tommy Richman
+Date: 2024-04-26
+Track: 1
+Disc: 1
+Genre: House
+Format: 44100:16:2
+mtime: 1776043606
+added: 1773550630
+song_end
+song_begin: Get Ur Freak On - Missy Elliott.flac
+Time: 236.933
+Title: Get Ur Freak On
+Artist: Missy Elliott
+Album: Miss E... So Addictive
+AlbumArtist: Missy Elliott
+Date: 2001-05-14
+Track: 5
+Disc: 1
+Genre: Rock; Electronic; Soundtrack; Pop; Rap
+Format: 44100:16:2
+mtime: 1776043639
+added: 1773550630
+song_end
+song_begin: One Beer - MF DOOM.flac
+Time: 258.586
+Title: One Beer
+Artist: MF DOOM
+Album: MM..FOOD
+AlbumArtist: MF DOOM
+Date: 2004-11-16
+Track: 4
+Disc: 1
+Genre: Rap; Hip Hop; Hip Hop Rap; Underground Hip Hop; Conscious Hip Hop
+Format: 44100:16:2
+mtime: 1776043859
+added: 1773550630
+song_end
+song_begin: Rapp Snitch Knishes - MF DOOM; Mr. Fantastik.flac
+Time: 172.893
+Title: Rapp Snitch Knishes
+Artist: MF DOOM; Mr. Fantastik
+Album: MM..FOOD
+AlbumArtist: MF DOOM
+Date: 2004-11-16
+Track: 13
+Disc: 1
+Genre: Rap; Hip Hop; Rap Rock; Hip Hop Rap; Alternative Hip Hop
+Format: 44100:16:2
+mtime: 1776043850
+added: 1773550630
+song_end
+song_begin: Tongue Tied - GROUPLOVE.flac
+Time: 218.013
+Title: Tongue Tied
+Artist: GROUPLOVE
+Album: Never Trust a Happy Song
+AlbumArtist: GROUPLOVE
+Date: 2011-09-02
+Track: 2
+Disc: 1
+Genre: Rock; Electronic; Pop; Electro; Indie Rock
+Format: 44100:16:2
+mtime: 1776043845
+added: 1773550630
+song_end
+song_begin: Cookie - NewJeans.flac
+Time: 235.562
+Title: Cookie
+Artist: NewJeans
+Album: NewJeans 1st EP 'New Jeans'
+AlbumArtist: NewJeans
+Date: 2022-08-01
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043975
+added: 1773550630
+song_end
+song_begin: Super Shy - NewJeans.flac
+Time: 154.666
+Title: Super Shy
+Artist: NewJeans
+Album: NewJeans 2nd EP 'Get Up'
+AlbumArtist: NewJeans
+Date: 2023-07-21
+Track: 2
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043889
+added: 1773550630
+song_end
+song_begin: ETA - NewJeans.flac
+Time: 151.373
+Title: ETA
+Artist: NewJeans
+Album: NewJeans 2nd EP 'Get Up'
+AlbumArtist: NewJeans
+Date: 2023-07-21
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043878
+added: 1773550630
+song_end
+song_begin: Cool With You - NewJeans.flac
+Time: 147.88
+Title: Cool With You
+Artist: NewJeans
+Album: NewJeans 2nd EP 'Get Up'
+AlbumArtist: NewJeans
+Date: 2023-07-21
+Track: 4
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043979
+added: 1773550630
+song_end
+song_begin: No Beef (feat. Miss Palmer) - Vocal Mix - AFROJACK; Steve Aoki; Miss Palmer.flac
+Time: 362.939
+Title: No Beef (feat. Miss Palmer) - Vocal Mix
+Artist: AFROJACK; Steve Aoki; Miss Palmer
+Album: No Beef
+AlbumArtist: AFROJACK; Steve Aoki
+Date: 2011-08-22
+Track: 1
+Disc: 1
+Genre: Electronic; House; Dutch House
+Format: 44100:16:2
+mtime: 1776043525
+added: 1773550630
+song_end
+song_begin: Not Like Us - Kendrick Lamar.flac
+Time: 274.192
+Title: Not Like Us
+Artist: Kendrick Lamar
+Album: Not Like Us
+AlbumArtist: Kendrick Lamar
+Date: 2024-05-04
+Track: 1
+Disc: 1
+Genre: Hip Hop; English; Diss Track; Pop / Rock; Billboard Hot 100
+Format: 88200:24:2
+mtime: 1776043581
+added: 1773550630
+song_end
+song_begin: Play Hard (feat. Ne-Yo & Akon) - David Guetta; Ne-Yo; Akon.flac
+Time: 201
+Title: Play Hard (feat. Ne-Yo & Akon)
+Artist: David Guetta; Ne-Yo; Akon
+Album: Nothing but the Beat (Ultimate Edition)
+AlbumArtist: David Guetta
+Date: 2012-12-07
+Track: 6
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044050
+added: 1773550630
+song_end
+song_begin: Oddloop - frederic.flac
+Time: 255.293
+Title: Oddloop
+Artist: frederic
+Album: oddloop
+AlbumArtist: frederic
+Date: 2014-09-24
+Track: 1
+Disc: 1
+Genre: J-Pop
+Format: 44100:16:2
+mtime: 1776043951
+added: 1773550630
+song_end
+song_begin: Sexy Bitch (feat. Akon) - David Guetta; Akon.flac
+Time: 195.853
+Title: Sexy Bitch (feat. Akon)
+Artist: David Guetta; Akon
+Album: One More Love
+AlbumArtist: David Guetta
+Date: 2011-08-05
+Track: 3
+Disc: 1
+Genre: Trance; Electronic; Pop; Dance; House
+Format: 44100:16:2
+mtime: 1776044059
+added: 1773550630
+song_end
+song_begin: Paint The Town Red - Doja Cat.flac
+Time: 231.75
+Title: Paint The Town Red
+Artist: Doja Cat
+Album: Paint The Town Red
+AlbumArtist: Doja Cat
+Date: 2023-08-04
+Track: 1
+Disc: 1
+Genre: Hip Hop; Contemporary R&B
+Format: 44100:24:2
+mtime: 1776044163
+added: 1773550630
+song_end
+song_begin: Get Into It (Yuh) - Doja Cat.flac
+Time: 138.293
+Title: Get Into It (Yuh)
+Artist: Doja Cat
+Album: Planet Her
+AlbumArtist: Doja Cat
+Date: 2021-06-25
+Track: 4
+Disc: 1
+Genre: Hip Hop
+Format: 44100:24:2
+mtime: 1776044193
+added: 1773550630
+song_end
+song_begin: Need to Know - Doja Cat.flac
+Time: 210.56
+Title: Need to Know
+Artist: Doja Cat
+Album: Planet Her
+AlbumArtist: Doja Cat
+Date: 2021-06-25
+Track: 5
+Disc: 1
+Genre: Hip Hop; Pop Rap; Contemporary R&B
+Format: 44100:24:2
+mtime: 1776044156
+added: 1773550630
+song_end
+song_begin: Kiss Me More (feat. SZA) - Doja Cat; SZA.flac
+Time: 208.666
+Title: Kiss Me More (feat. SZA)
+Artist: Doja Cat; SZA
+Album: Planet Her
+AlbumArtist: Doja Cat
+Date: 2021-06-25
+Track: 14
+Disc: 1
+Genre: Pop
+Format: 44100:24:2
+mtime: 1776044171
+added: 1773550630
+song_end
+song_begin: PUNK TACTICS - Joey Valence & Brae.flac
+Time: 143.609
+Title: PUNK TACTICS
+Artist: Joey Valence & Brae
+Album: PUNK TACTICS
+AlbumArtist: Joey Valence & Brae
+Date: 2023-09-08
+Track: 1
+Disc: 1
+Genre: Rap
+Format: 44100:24:2
+mtime: 1776043629
+added: 1773550630
+song_end
+song_begin: Royals - Lorde.flac
+Time: 190.185
+Title: Royals
+Artist: Lorde
+Album: Pure Heroine
+AlbumArtist: Lorde
+Date: 2013-09-27
+Track: 3
+Disc: 1
+Genre: Rock; Pop; Dance; Hip Hop; World
+Format: 44100:16:2
+mtime: 1776043719
+added: 1773550630
+song_end
+song_begin: Pursuit Of Happiness - Extended Steve Aoki Remix - Kid Cudi; MGMT; Ratatat; Steve Aoki.flac
+Time: 373.62600000000003
+Title: Pursuit Of Happiness - Extended Steve Aoki Remix
+Artist: Kid Cudi; MGMT; Ratatat; Steve Aoki
+Album: Pursuit Of Happiness [Extended Steve Aoki Remix (Explicit)]
+AlbumArtist: Kid Cudi
+Date: 2012-01-01
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044065
+added: 1773550630
+song_end
+song_begin: Habits (Stay High) - Hippie Sabotage Remix - Tove Lo; Hippie Sabotage.flac
+Time: 258.933
+Title: Habits (Stay High) - Hippie Sabotage Remix
+Artist: Tove Lo; Hippie Sabotage
+Album: Queen Of The Clouds (Blueprint Edition)
+AlbumArtist: Tove Lo
+Date: 2015-10-30
+Track: 23
+Disc: 1
+Genre: Downtempo; Hip-Hop; Alternative; Electropop; Pop Music
+Format: 44100:16:2
+mtime: 1776043711
+added: 1773550630
+song_end
+song_begin: Big Poppa - 2005 Remaster - The Notorious B.I.G.flac
+Time: 252.746
+Title: Big Poppa - 2005 Remaster
+Artist: The Notorious B.I.G.
+Album: Ready to Die (The Remaster; 2015 Remaster)
+AlbumArtist: The Notorious B.I.G.
+Date: 1994-09-13
+Track: 12
+Disc: 1
+Genre: Rap; Hip-Hop; Hip Hop; Gangsta Rap; Hardcore Rap
+Format: 44100:16:2
+mtime: 1776043835
+added: 1773550630
+song_end
+song_begin: Dutty Love - Don Omar; NATTI NATASHA.flac
+Time: 285.333
+Title: Dutty Love
+Artist: Don Omar; NATTI NATASHA
+Album: Reggaeton Viejo
+AlbumArtist: Various Artists
+Date: 2020-02-21
+Track: 13
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043938
+added: 1773550630
+song_end
+song_begin: Black and Yellow - Wiz Khalifa.flac
+Time: 217.666
+Title: Black and Yellow
+Artist: Wiz Khalifa
+Album: Rolling Papers
+AlbumArtist: Wiz Khalifa
+Date: 2011-03-29
+Track: 3
+Disc: 1
+Genre: Rap; Hip Hop; Gangsta Rap; Pop Rap; Hardcore Rap
+Format: 44100:16:2
+mtime: 1776043677
+added: 1773550630
+song_end
+song_begin: Black Beatles - Rae Sremmurd; Gucci Mane.flac
+Time: 291.89300000000003
+Title: Black Beatles
+Artist: Rae Sremmurd; Gucci Mane
+Album: SremmLife 2 (Deluxe)
+AlbumArtist: Rae Sremmurd
+Date: 2016-08-12
+Track: 5
+Disc: 1
+Genre: Pop; Alternative Rock; Hip Hop
+Format: 44100:16:2
+mtime: 1776044098
+added: 1773550630
+song_end
+song_begin: Ms. Jackson - Outkast.flac
+Time: 270.50600000000003
+Title: Ms. Jackson
+Artist: Outkast
+Album: Stankonia
+AlbumArtist: Outkast
+Date: 2000-10-31
+Track: 5
+Disc: 1
+Genre: Electronic; Drum And Bass; Rap; Hip-Hop; Hip Hop
+Format: 44100:24:2
+mtime: 1776043696
+added: 1773550630
+song_end
+song_begin: Bruk It Down - Mr. Vegas.flac
+Time: 170.96
+Title: Bruk It Down
+Artist: Mr. Vegas
+Album: Strictly The Best Vol. 47
+AlbumArtist: Strictly The Best
+Date: 2012-12-20
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043647
+added: 1773550630
+song_end
+song_begin: Praise The Lord (Da Shine) (feat. Skepta) - A$AP Rocky; Skepta.flac
+Time: 205.81300000000002
+Title: Praise The Lord (Da Shine) (feat. Skepta)
+Artist: A$AP Rocky; Skepta
+Album: TESTING
+AlbumArtist: A$AP Rocky
+Date: 2018-05-25
+Track: 5
+Disc: 1
+Genre: Hip Hop; East Coast Hip Hop; Hip Hop
+Format: 44100:24:2
+mtime: 1776044045
+added: 1773550630
+song_end
+song_begin: The Breaks - Kurtis Blow.flac
+Time: 469.266
+Title: The Breaks
+Artist: Kurtis Blow
+Album: The Best Of Kurtis Blow
+AlbumArtist: Kurtis Blow
+Date: 1994-01-01
+Track: 1
+Disc: 1
+Genre: Rap; Electro; Hip Hop; Funk; Pop Rap
+Format: 44100:16:2
+mtime: 1776043751
+added: 1773550630
+song_end
+song_begin: Without Me - Eminem.flac
+Time: 290.32
+Title: Without Me
+Artist: Eminem
+Album: The Eminem Show
+AlbumArtist: Eminem
+Date: 2002-05-26
+Track: 10
+Disc: 1
+Genre: Rock; Rap; Hip-Hop; Hip Hop; Detroit Hip-Hop
+Format: 44100:16:2
+mtime: 1776043778
+added: 1773550630
+song_end
+song_begin: Superman - Eminem; Dina Rae.flac
+Time: 350.32
+Title: Superman
+Artist: Eminem; Dina Rae
+Album: The Eminem Show
+AlbumArtist: Eminem
+Date: 2002-05-26
+Track: 13
+Disc: 1
+Genre: Rap; Hip Hop; Detroit Hip-Hop; Pop Rap; Hardcore Rap
+Format: 44100:16:2
+mtime: 1776043895
+added: 1773550630
+song_end
+song_begin: Insane in the Brain - Cypress Hill.flac
+Time: 208.266
+Title: Insane in the Brain
+Artist: Cypress Hill
+Album: The Essential Cypress Hill
+AlbumArtist: Cypress Hill
+Date: 2014-10-14
+Track: 2
+Disc: 1
+Genre: Pop; Rap; Hip-Hop; Hip Hop; Bass Music
+Format: 44100:16:2
+mtime: 1776043673
+added: 1773550630
+song_end
+song_begin: Tokyo Drift (Fast & Furious) - From The Fast And The Furious Tokyo Drift Soundtrack - Teriyaki Boyz.flac
+Time: 255.173
+Title: Tokyo Drift (Fast & Furious) - From "The Fast And The Furious: Tokyo Drift" Soundtrack
+Artist: Teriyaki Boyz
+Album: The Fast And The Furious: Tokyo Drift (Original Motion Picture Soundtrack)
+AlbumArtist: Various Artists
+Date: 2006-06-20
+Track: 1
+Disc: 1
+Genre: Soundtrack; Rap; Hip Hop; Movie Soundtrack; Producer Tag - Pharrell
+Format: 44100:16:2
+mtime: 1776043817
+added: 1773550630
+song_end
+song_begin: Six Days - Remix - DJ Shadow; Mos Def.flac
+Time: 232
+Title: Six Days - Remix
+Artist: DJ Shadow; Mos Def
+Album: The Fast And The Furious: Tokyo Drift (Original Motion Picture Soundtrack)
+AlbumArtist: Various Artists
+Date: 2006-06-20
+Track: 2
+Disc: 1
+Genre: Electronic; Soundtrack; Instrumental; Hip Hop; Trip Hop
+Format: 44100:16:2
+mtime: 1776043802
+added: 1773550630
+song_end
+song_begin: Conteo - Don Omar.flac
+Time: 196.333
+Title: Conteo
+Artist: Don Omar
+Album: The Fast And The Furious: Tokyo Drift (Original Motion Picture Soundtrack)
+AlbumArtist: Various Artists
+Date: 2006-06-20
+Track: 11
+Disc: 1
+Genre: Soundtrack; Spanish; Latin; Movie Soundtrack
+Format: 44100:16:2
+mtime: 1776043932
+added: 1773550630
+song_end
+song_begin: Guaya Guaya - Don Omar.flac
+Time: 193.613
+Title: Guaya Guaya
+Artist: Don Omar
+Album: The Last Don II
+AlbumArtist: Don Omar
+Date: 2015-06-16
+Track: 2
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043915
+added: 1773550630
+song_end
+song_begin: Famous - Kanye West.flac
+Time: 196.037
+Title: Famous
+Artist: Kanye West
+Album: The Life Of Pablo
+AlbumArtist: Kanye West
+Date: 2016-06-10
+Track: 4
+Disc: 1
+Genre: Hip-Hop; Pop Rap; Experimental Hip Hop
+Format: 44100:16:2
+mtime: 1776043594
+added: 1773550630
+song_end
+song_begin: Stan - Eminem; Dido.flac
+Time: 404.106
+Title: Stan
+Artist: Eminem; Dido
+Album: The Marshall Mathers LP
+AlbumArtist: Eminem
+Date: 2001-08-20
+Track: 3
+Disc: 2
+Genre: Electronic; Pop; Rap; Blues; Hip-Hop
+Format: 44100:16:2
+mtime: 1776043766
+added: 1773550630
+song_end
+song_begin: The Real Slim Shady - Eminem.flac
+Time: 284.2
+Title: The Real Slim Shady
+Artist: Eminem
+Album: The Marshall Mathers LP
+AlbumArtist: Eminem
+Date: 2001-08-20
+Track: 8
+Disc: 2
+Genre: Rap; Blues; Hip-Hop; Hip Hop; Detroit Hip-Hop
+Format: 44100:16:2
+mtime: 1776043783
+added: 1773550630
+song_end
+song_begin: Going On - Gnarls Barkley; CeeLo Green; Danger Mouse.flac
+Time: 172.32
+Title: Going On
+Artist: Gnarls Barkley; CeeLo Green; Danger Mouse
+Album: The Odd Couple
+AlbumArtist: Gnarls Barkley; CeeLo Green; Danger Mouse
+Date: 2008-05-01
+Track: 3
+Disc: 1
+Genre: Pop; Hip Hop; Funk; Soul; Pop Rap
+Format: 44100:16:2
+mtime: 1776043724
+added: 1773550630
+song_end
+song_begin: Alright - Kendrick Lamar.flac
+Time: 219.33700000000002
+Title: Alright
+Artist: Kendrick Lamar
+Album: To Pimp A Butterfly
+AlbumArtist: Kendrick Lamar
+Date: 2015-03-16
+Track: 7
+Disc: 1
+Genre: Rap; Hip Hop; West Coast Hip Hop; Jazz Rap; Conscious Hip Hop
+Format: 44100:24:2
+mtime: 1776043731
+added: 1773550630
+song_end
+song_begin: Tom's Diner - AnnenMayKantereit; Giant Rooks.flac
+Time: 269.333
+Title: Tom's Diner
+Artist: AnnenMayKantereit; Giant Rooks
+Album: Tom's Diner
+AlbumArtist: AnnenMayKantereit; Giant Rooks
+Date: 2019-06-28
+Track: 1
+Disc: 1
+Genre: Rock; Pop; Pop Rock
+Format: 44100:16:2
+mtime: 1776043492
+added: 1773550630
+song_end
+song_begin: Duvet - bôa.flac
+Time: 203.6
+Title: Duvet
+Artist: bôa
+Album: Twilight
+AlbumArtist: bôa
+Date: 2001-03-21
+Track: 1
+Disc: 1
+Genre: Rock; Soundtrack; Pop; Alternative Rock; Indie Rock
+Format: 44100:24:2
+mtime: 1776044148
+added: 1773550630
+song_end
+song_begin: Quitipon - Radio Edit - E.A. Flow.flac
+Time: 252.98600000000002
+Title: Quitipon - Radio Edit
+Artist: E.A. Flow
+Album: Un sitio llamado "Lejos"
+AlbumArtist: E.A. Flow
+Date: 2025-08-30
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044262
+added: 1776045761
+song_end
+song_begin: Una Vaina Loca - Fuego.flac
+Time: 188.894
+Title: Una Vaina Loca
+Artist: Fuego
+Album: Una Vaina Loca
+AlbumArtist: Fuego
+Date: 2011-08-10
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044003
+added: 1773550630
+song_end
+song_begin: Ashawo - Remix - Flavour.flac
+Time: 262.373
+Title: Ashawo - Remix
+Artist: Flavour
+Album: Uplifted
+AlbumArtist: Flavour
+Date: 2010-07-20
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044010
+added: 1773550630
+song_end
+song_begin: Viajo Sin Ver (feat. Duran the Coach & Yondoe) - Jon Z; Duran The Coach; Yondoe.flac
+Time: 193.56
+Title: Viajo Sin Ver (feat. Duran the Coach & Yondoe)
+Artist: Jon Z; Duran The Coach; Yondoe
+Album: Viajo Sin Ver (feat. Duran the Coach & Yondoe)
+AlbumArtist: Jon Z
+Date: 2017-02-16
+Track: 1
+Disc: 1
+Format: 44100:16:2
+mtime: 1776043634
+added: 1773550630
+song_end
+song_begin: We Are The People - Empire Of The Sun.flac
+Time: 267.354
+Title: We Are The People
+Artist: Empire Of The Sun
+Album: Walking On A Dream (10th Anniversary Edition)
+AlbumArtist: Empire Of The Sun
+Date: 2008-10-03
+Track: 4
+Disc: 1
+Genre: Rock; Electronic; Pop; New Wave; Electro
+Format: 44100:16:2
+mtime: 1776043540
+added: 1773550630
+song_end
+song_begin: We Be Burnin' - Sean Paul.flac
+Time: 215.213
+Title: We Be Burnin'
+Artist: Sean Paul
+Album: We Be Burnin'
+AlbumArtist: Sean Paul
+Date: 2005-09-12
+Track: 1
+Disc: 1
+Genre: Rap; Reggae; World; Dancehall; Dance Hall
+Format: 44100:16:2
+mtime: 1776044113
+added: 1773550630
+song_end
+song_begin: Welcome To Jamrock - Damian Marley.flac
+Time: 213.20000000000002
+Title: Welcome To Jamrock
+Artist: Damian Marley
+Album: Welcome to Jamrock
+AlbumArtist: Damian Marley
+Date: 2005-01-01
+Track: 3
+Disc: 1
+Genre: Electronic; Hip Hop; Reggae; Roots Reggae; Dancehall
+Format: 44100:16:2
+mtime: 1776043620
+added: 1773550630
+song_end
+song_begin: World Hold On (Children of the Sky) - Radio Edit - Bob Sinclar; Steve Edwards.flac
+Time: 199.19400000000002
+Title: World Hold On (Children of the Sky) - Radio Edit
+Artist: Bob Sinclar; Steve Edwards
+Album: World Hold On (Children of the Sky) [Radio Edit]
+AlbumArtist: Bob Sinclar
+Date: 2006-06-06
+Track: 1
+Disc: 1
+Genre: Alternative Rock; Dance; House; Electronica Dance
+Format: 44100:24:2
+mtime: 1776043602
+added: 1773550630
+song_end
+song_begin: Young, Wild & Free (feat. Bruno Mars) - Snoop Dogg; Wiz Khalifa; Bruno Mars.flac
+Time: 207.333
+Title: Young, Wild & Free (feat. Bruno Mars)
+Artist: Snoop Dogg; Wiz Khalifa; Bruno Mars
+Album: Young, Wild & Free (feat. Bruno Mars)
+AlbumArtist: Snoop Dogg; Wiz Khalifa
+Date: 2011-10-11
+Track: 1
+Disc: 1
+Genre: Soundtrack; Pop; Rap; Hip-Hop; Hip Hop
+Format: 44100:16:2
+mtime: 1776043773
+added: 1773550630
+song_end
+song_begin: 季節は次々死んでいく - amazarashi.flac
+Time: 338.706
+Title: 季節は次々死んでいく
+Artist: amazarashi
+Album: 世界収束二一一六
+AlbumArtist: amazarashi
+Date: 2016-02-24
+Track: 3
+Disc: 1
+Format: 44100:16:2
+mtime: 1776044246
+added: 1776045761
+song_end

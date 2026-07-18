@@ -1,0 +1,30 @@
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+overview {
+    zoom 0.7
+}
+
+environment {
+      XDG_DATA_DIRS "/run/current-system/sw/share:/usr/local/share:/usr/share:/var/lib/flatpak/exports/share:~/.local/share/flatpak/exports/share"
+}
+
+include "animations.kdl"
+include "autostart.kdl"
+include "input.kdl"
+include "keybinds.kdl"
+include "visual.kdl"
+include "window-rules.kdl"
+include "noctalia.kdl"
+//include "layout.kdl"
+include "display.kdl"
+
+blur {
+    saturation 1.5000000000000004
+
+    noise 0.02
+
+    passes 7
+
+    offset 2.0000000000000004
+}
+prefer-no-csd

@@ -1,0 +1,41 @@
+layout {
+    background-color "transparent"
+    gaps 8
+    center-focused-column "never"
+    
+    border {
+        width 2
+    }
+    
+    focus-ring {
+        width 1.5
+    }
+    
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
+    
+    struts 
+}
+
+overview {
+    workspace-shadow {
+        off
+    }
+}
+
+window-rule {
+    tiled-state true
+}
+
+// Regla para el wallpaper estacionario
+layer-rule {
+    match namespace="^noctalia-wallpaper"
+    place-within-backdrop true
+}
+
+hotkey-overlay {
+    skip-at-startup ;
+}
